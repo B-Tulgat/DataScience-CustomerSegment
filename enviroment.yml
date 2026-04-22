@@ -1,0 +1,21 @@
+name: customer_segment
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - lightgbm
+  - shap
+  - networkx
+  - umap-learn
+  - datasets
+  - hdbscan
+  - huggingface_hub
+  - notebook
+  - ipykernel

@@ -1,0 +1,22 @@
+|--- cat_share_cat_cnt_Эмийн сан/Эрүүл мэнд <= 0.00
+|   |--- cat_share_cat_cnt_Автомотор <= 0.01
+|   |   |--- total_spend <= 725150.00
+|   |   |   |--- class: 6
+|   |   |--- total_spend >  725150.00
+|   |   |   |--- class: 5
+|   |--- cat_share_cat_cnt_Автомотор >  0.01
+|   |   |--- total_spend <= 438500.00
+|   |   |   |--- class: 1
+|   |   |--- total_spend >  438500.00
+|   |   |   |--- class: 5
+|--- cat_share_cat_cnt_Эмийн сан/Эрүүл мэнд >  0.00
+|   |--- total_spend <= 1419200.00
+|   |   |--- total_spend <= 291850.00
+|   |   |   |--- class: 0
+|   |   |--- total_spend >  291850.00
+|   |   |   |--- class: 3
+|   |--- total_spend >  1419200.00
+|   |   |--- num_transactions <= 24.50
+|   |   |   |--- class: 4
+|   |   |--- num_transactions >  24.50
+|   |   |   |--- class: 2
